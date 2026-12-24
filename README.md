@@ -172,6 +172,7 @@ Starting in 2021, as LLMs evolved rapidly and the technology matured, we began t
 - [LangSmith](https://langsmith.io/) - A monitoring and debugging platform by the LangChain team that provides systematic performance tracking, error analysis, and logging for LLM-based applications.
 - [OpenLLM (by BentoML)](https://docs.bentoml.org/en/latest/openllm/) - A deployment tool from BentoML that simplifies serving various large language models in production environments.
 - [PromptLayer](https://promptlayer.com/) - A tool for tracking and analyzing prompt engineering experiments, helping optimize prompt performance and outcomes.
+- [Apidly Cloud](https://apidly.com/?utm_source=github.com&utm_medium=directory&utm_campaign=dir_2612) - Managed GPU servers for AI, billed by the second from prepaid credit. Templates for ComfyUI, vLLM, Jupyter and fine-tuning, OpenAI-compatible endpoints, REST API, CLI and SDKs.
 
 [:arrow_up: Go to top](#top)
 
